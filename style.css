@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* @keyframes appear {
+    from {
+        opacity: 0;
+        
+    }
+
+    to {
+        opacity: 1;
+        
+    }
+} */
+
+
+
+.sec1 {
+    background-image: url(./images/cam.avif);
+    /* border-radius:50px ; */
+    height: 750px;
+    width: 100%;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+
+
+    & nav {
+        backdrop-filter: blur(50px);
+        height: 60px;
+        width: 100%;
+        padding: 15px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 20px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        position: fixed;
+        top: 10;
+        z-index: 1;
+
+
+    }
+
+    & button {
+        border: 2px solid rgb(0, 0, 0);
+        padding: 3px;
+        border-radius: 5px;
+        padding-left: 15px;
+        padding-right: 15px;
+        font-size: 15px;
+        margin-right: 50px;
+        color: rgb(255, 255, 255);
+        background-color: rgba(0, 0, 0, 0.786);
+    }
+
+    & button:hover {
+        background-color: rgba(255, 255, 255, 0.786);
+        color: rgb(0, 0, 0);
+    }
+
+
+    & a {
+        padding: 0px 50px;
+        color: rgba(0, 0, 0, 0.595);
+        text-decoration: none;
+    }
+
+    & a:hover {
+        color: black;
+    }
+}
+
+.txt {
+    color: black;
+    margin-left: 50px;
+    font-weight: 800;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+}
+
+.div1 {
+    position: relative;
+    top: 300px;
+    padding-left: 200px;
+    animation: fadeInOpacity 1s linear;
+    animation-iteration-count: view();
+    animation-timing-function: ease-in-out;
+    animation-duration: 1s;
+    
+    
+    
+
+    & h1 {
+        color: white;
+        font-size: 60px;
+        font-weight: 800;
+       
+    
+    }
+
+    & p {
+        font-size: 20px;
+        color: rgba(255, 255, 255, 0.8);
+        font-weight: 600;
+        padding-left: 10px;
+        
+    
+    }
+}
+
+.block{
+    animation: appear;
+    animation-timeline: view();
+    animation-range: entry 0;
+    animation-duration: 2s;
+}
+
+@keyframes fadeInOpacity {
+	from {
+		opacity: 0;
+        
+	}
+	to {
+		opacity: 1;
+        
+	}
+}
+
+.sec2{
+    /* border-radius: 50px; */
+    background-color: rgb(138, 157, 181);
+    padding: 50px;
+    height: 750px;
+    /* position: sticky;
+    top: 0;
+    z-index: -1; */
+    
+}
+
+
+.card{
+    animation: appear 1s linear;
+    animation-timeline: view();
+    animation-range: entry 0;
+
+
+    height: 10px;
+    width: 300px;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 150px;
+    margin: 30px;
+
+    & img{
+        padding: 20px;
+        margin-left: 15px;
+        border-radius: 50px;
+    }
+
+    & h1{
+        padding: 5px;
+    }
+
+    & p{
+        text-align: center;
+    }
+   
+}
+
+.sec3{
+    /* background-color: rgb(197, 185, 220); */
+    background-color:  #55969d;
+
+    /* border-radius: 50px; */
+    height: 650px;
+    /* position: sticky;
+    top: 0;
+    z-index:1 */
+}
+
+.div2 h1{
+    color: white;
+    font-size: 60px;
+    font-weight: 800;
+    position: relative;
+    top: 80px;
+    text-align: center;
+
+    animation: txt 1s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 20%
+    
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+        
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+       
+    }
+}
+
+
+@keyframes txt {
+    from {
+        opacity: 0;
+        transform: translateY(-100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes about {
+    from {
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+.about{
+    height: 300px;
+    width: 300px;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 160px;
+
+    animation: about 1s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 50%;
+
+    & h1{
+        text-align: center;
+        color: white;
+        font-weight: 600;
+    } 
+
+    & p{
+        text-align: justify;
+        padding: 10px;
+        color: white;
+    }
+}
+
+.footer{
+    height: 100px;
+    width: 100%;
+    background-color: rgb(235, 237, 205);
+}
